@@ -1,0 +1,97 @@
+.login-phone-input {
+  position: relative !important;
+}
+
+.login-phone-input .form-control {
+  width: 100% !important;
+  height: 60px !important;
+  background: #ffffff !important;
+  border: 1px solid rgba(156, 163, 175, 0.3) !important;
+  border-radius: 8px !important;
+  font-size: 16px !important;
+  color: #301F17 !important;
+  padding-left: 65px !important;
+  text-align: left !important;
+}
+
+/* Optional: Add a subtle separator between country and number */
+.login-phone-input::after {
+  content: "";
+  position: absolute;
+  left: 55px;
+  top: 25%;
+  height: 50%;
+  width: 1px;
+  background-color: #DACCBE;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.login-phone-input .flag-dropdown {
+  background: transparent !important;
+  border: none !important;
+  translate: 5px -5px;
+  border-radius: 18px 0 0 18px !important;
+  height: calc(100% - 2px) !important;
+  top: 1px !important;
+  left: 1px !important;
+  z-index: 2 !important;
+  width: 55px !important;
+}
+
+.login-phone-input .selected-flag {
+  background: transparent !important;
+  padding: 0 0 0 15px !important;
+  width: 60px !important;
+  height: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+}
+
+.login-phone-input .selected-flag .flag {
+  transform: scale(1.1) !important;
+  margin: 0 !important;
+}
+
+.login-phone-input .selected-flag .dial-code {
+  display: none !important;
+}
+
+.login-phone-input .selected-flag .arrow {
+  display: none !important;
+}
+
+/* If the user wants the flag back, we can easily remove 'display: none' */
+
+.login-phone-input .country-list {
+  position: absolute !important;
+  width: 88vw !important;
+  border-radius: 12px !important;
+  bottom: 100% !important;
+  top: auto !important;
+  margin-bottom: 8px !important;
+  background: #fff !important;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.1) !important;
+  max-height: 260px !important;
+  overflow-y: auto !important;
+  z-index: 100 !important;
+}
+
+.login-phone-input .country-list .search {
+  padding: 12px !important;
+  background-color: #f9f9f9 !important;
+  border-bottom: 1px solid #eee !important;
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 10 !important;
+}
+
+.login-phone-input .country-list .search-box {
+  width: 100% !important;
+  border: 1px solid #DACCBE !important;
+  border-radius: 8px !important;
+  padding: 10px 12px !important;
+  margin-left: 0 !important;
+  font-size: 14px !important;
+}

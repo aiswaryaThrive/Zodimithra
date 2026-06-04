@@ -1,0 +1,1655 @@
+{
+    "common": {
+        "home": "Home",
+        "calendar": "Calendar",
+        "astrology": "Astrology",
+        "explore": "Explore",
+        "wellBeing": "Well-Being",
+        "profile": "Profile",
+        "wallet": "Wallet",
+        "comingSoon": "Coming Soon"
+    },
+    "onboarding": {
+        "title": "Your Language",
+        "subtitle": "Let's personalize your cosmic journey",
+        "next": "Next"
+    },
+    "home": {
+        "header": {
+            "greeting": {
+                "morning": "Good Morning",
+                "afternoon": "Good Afternoon",
+                "evening": "Good Evening"
+            },
+            "you": "You",
+            "add": "Add"
+        },
+        "horoscope": {
+            "title": {
+                "daily": "Daily Horoscope",
+                "weekly": "Weekly Horoscope",
+                "yearly": "Yearly Horoscope"
+            },
+            "tabs": {
+                "daily": "Daily",
+                "weekly": "Weekly",
+                "yearly": "Yearly"
+            },
+            "unableToLoad": "Unable to load your horoscope. Please try again later.",
+            "showLess": "Show Less",
+            "readFull": "Read Full Analysis",
+            "paragraph": {
+                "relationships": "In relationships, ",
+                "finance": "Financially, ",
+                "health": "For your health, "
+            }
+        },
+        "cosmicEnergy": {
+            "title": "Today's Cosmic Energy",
+            "unableToLoad": "Unable to load today's cosmic energy.",
+            "readMore": "Read more",
+            "readLess": "Read less",
+            "readFull": "Read Full Analysis",
+            "planets": {
+                "moon": "Moon",
+                "sun": "Sun",
+                "raising": "Raising"
+            }
+        },
+        "luckyInfo": {
+            "lucky": "Lucky",
+            "number": "Number",
+            "auspiciousTime": "Auspicious time"
+        },
+        "mantras": {
+            "title": "Daily Mantras",
+            "transcript": "TRANSCRIPT",
+            "moreMantras": "MORE MANTHRAS..."
+        },
+        "vlog": {
+            "pill": "Astro Vlog",
+            "defaultTitle": "Cosmic Transits",
+            "likes": "{{count}} likes",
+            "viewsCount": "{{count}} views",
+            "views": "views",
+            "watchNow": "Watch now"
+        },
+        "consult": "Consult an Astrologer",
+        "viewAll": "View All"
+    },
+    "profile": {
+        "title": "Profile",
+        "subtitle": "View your profile",
+        "rateUs": "Rate us",
+        "contactUs": "Contact us",
+        "followUs": "Follow us",
+        "notification": "Notification",
+        "fontSize": "Font Size",
+        "medium": "Medium",
+        "wallet": "Wallet",
+        "orderHistory": "Order History",
+        "subscriptions": "Subscriptions",
+        "freePlan": "Free Plan",
+        "changeLanguage": "Change Language",
+        "changeProfileIcon": "Change Profile Icon",
+        "logout": "Logout",
+        "deleteAccount": "Delete Account",
+        "logoutMessage": "Are you sure you want to logout? You will need to verify your phone number again to access your account.",
+        "deleteAccountMessage": "Your account will be deactivated. You can log back in and recover your account within 90 days. After 90 days, your data will be permanently removed.",
+        "logoutSuccess": "You have been logged out successfully.",
+        "deleteAccountSuccess": "Your account has been deactivated. You can recover it within 90 days.",
+        "languageUpdated": "Language updated successfully.",
+        "languageUpdateError": "Unable to change language right now.",
+        "selectLanguage": "Select Language",
+        "selectLanguageDescription": "Choose the language you want to use in the app.",
+        "cancel": "Cancel",
+        "delete": "Delete"
+    },
+    "editProfile": {
+        "title": "Edit Profile",
+        "profileImageAlt": "Profile",
+        "cameraAlt": "Camera",
+        "name": "Name",
+        "email": "Email",
+        "password": "Password",
+        "passwordHint": "Leave blank to keep unchanged",
+        "passwordPlaceholder": "••••••••••••",
+        "dateOfBirth": "Date of Birth",
+        "placeOfBirth": "Place of Birth",
+        "birthPlacePlaceholder": "Search your birth place",
+        "countryRegion": "Country/Region",
+        "selectCountry": "Select Country",
+        "noMatchingLocation": "No matching location found. Please try a different location.",
+        "updateSuccess": "Profile updated successfully!",
+        "updateError": "Failed to update profile.",
+        "saveChanges": "Save changes"
+    },
+    "tools": {
+        "vastuCompassBanner": {
+            "label": "Room Direction Analyser",
+            "title": "Vastu Compass",
+            "description": "Book authentic Vedic rituals performed by learned pandits at sacred temples"
+        },
+        "vastuRooms": {
+            "bedroom": "Bedroom",
+            "kitchen": "Kitchen",
+            "pujaRoom": "Puja Room",
+            "livingRoom": "Living Room",
+            "bathroom": "Bathroom"
+        },
+        "vastuCompassPage": {
+            "directionPrompt": "Point towards the direction for your <room>{{room}}</room>"
+        },
+        "vastuDirectionGuide": {
+            "title": "Direction Guide for {{room}}",
+            "auspicious": "Auspicious",
+            "neutral": "Neutral",
+            "avoid": "Avoid"
+        },
+        "vastuTipCard": {
+            "title": "Vastu Tip"
+        },
+        "vastuTips": {
+            "bedroom": "The ideal direction for a Bedroom according to Vastu Shastra is South-West. This promotes stability, rest, and positive energy flow.",
+            "kitchen": "The ideal direction for a Kitchen is South-East (Agni Kund). North-West is the second best option. Avoid North-East to prevent health issues.",
+            "pujaRoom": "The ideal direction for a Puja Room is North-East. The idols should face East or West for prosperity.",
+            "livingRoom": "Living rooms should ideally be in the East or North. This encourages positive social interactions and harmony."
+        },
+        "gemstoneFinder": {
+            "subtitle": "find your gemstone using your birth details",
+            "birthDetails": "Birth Details",
+            "dateOfBirth": "Date of Birth",
+            "selectDate": "Select date",
+            "timeOfBirth": "Time of Birth",
+            "placeOfBirth": "Place of Birth",
+            "searchLocation": "Search location",
+            "gender": "Gender",
+            "male": "Male",
+            "female": "Female",
+            "findGemstone": "Find Gemstone",
+            "validation": {
+                "fillDetails": "Please fill in all birth details and search/select your location."
+            }
+        },
+        "gemstoneResult": {
+            "title": "Your Gemstone",
+            "subtitle": "Cosmically aligned to your birth chart",
+            "loading": "Analyzing your planetary positions...",
+            "error": "Failed to calculate your gemstone details.",
+            "goBack": "Go Back & Try Again",
+            "recommended": "RECOMMENDED",
+            "aboutTitle": "About this Gemstone",
+            "benefitsTitle": "Benefits for You",
+            "startingAt": "Starting at",
+            "certifiedShipping": "Certified · Free shipping",
+            "authentic": "Authentic",
+            "purchase": "Purchase Gemstone",
+            "consult": "Consult Astrologer First",
+            "gemstones": {
+                "redCoral": {
+                    "name": "Red Coral (Moonga)",
+                    "rulingPlanet": "Mars",
+                    "description": "The Red Coral, ruled by Mars, ignites willpower, courage, and physical strength. As your Life Stone, it acts as a cosmic shield against dynamic obstacles, cures lethargy, and enhances leadership traits.",
+                    "benefits": [
+                        {
+                            "title": "Boosts Courage",
+                            "desc": "Overcomes fear and self-doubt."
+                        },
+                        {
+                            "title": "Physical Strength",
+                            "desc": "Enhances stamina and muscular health."
+                        },
+                        {
+                            "title": "Removes Obstacles",
+                            "desc": "Shields against dynamic and active challenges."
+                        }
+                    ]
+                },
+                "whiteSapphire": {
+                    "name": "White Sapphire",
+                    "rulingPlanet": "Venus",
+                    "description": "The White Sapphire, ruled by Venus, enhances artistic talent, luxury, and peace of mind. As your Life Stone, it attracts immense wealth, professional elegance, and highly harmonious relationships.",
+                    "benefits": [
+                        {
+                            "title": "Attracts Luxury",
+                            "desc": "Brings material success, elegance, and beauty."
+                        },
+                        {
+                            "title": "Relationship Harmony",
+                            "desc": "Fosters deep love and peaceful relationships."
+                        },
+                        {
+                            "title": "Creative Clarity",
+                            "desc": "Unlocks high artistic and imaginative skills."
+                        }
+                    ]
+                },
+                "naturalEmerald": {
+                    "name": "Natural Emerald (Panna)",
+                    "rulingPlanet": "Mercury",
+                    "description": "The Natural Emerald, ruled by Mercury, boosts intelligence, sharpens your reasoning, and maximizes communication. As your Life Stone, it fosters immense business growth, mental clarity, and memory power.",
+                    "benefits": [
+                        {
+                            "title": "Sharpens Intellect",
+                            "desc": "Improves logic, memory, and analysis skills."
+                        },
+                        {
+                            "title": "Eloquent Speech",
+                            "desc": "Enhances public speaking and self-expression."
+                        },
+                        {
+                            "title": "Business Success",
+                            "desc": "Attracts wealth, trade luck, and career growth."
+                        }
+                    ]
+                },
+                "naturalPearl": {
+                    "name": "Natural Pearl (Moti)",
+                    "rulingPlanet": "Moon",
+                    "description": "The Natural Pearl, ruled by the Moon, governs emotional balance, calm, and mental health. As your Life Stone, it stabilizes thoughts, cools down anger, and brings domestic harmony and profound wisdom.",
+                    "benefits": [
+                        {
+                            "title": "Calms Emotions",
+                            "desc": "Reduces anxiety, anger, and mood swings."
+                        },
+                        {
+                            "title": "Mental Focus",
+                            "desc": "Brings clarity, stability, and peaceful sleep."
+                        },
+                        {
+                            "title": "Family Peace",
+                            "desc": "Fosters warm domestic relations and compassion."
+                        }
+                    ]
+                },
+                "burmeseRuby": {
+                    "name": "Burmese Ruby",
+                    "rulingPlanet": "Sun",
+                    "description": "The Burmese Ruby, ruled by the Sun, ignites courage and vitality in its wearer. Known as the \"King of Gems,\" it harmonizes your solar energy and brings prosperity, recognition, and emotional balance.",
+                    "benefits": [
+                        {
+                            "title": "Boosts Confidence",
+                            "desc": "Strengthens self-esteem and leadership."
+                        },
+                        {
+                            "title": "Improves Vitality",
+                            "desc": "Enhances passion and emotional warmth."
+                        },
+                        {
+                            "title": "Removes Obstacles",
+                            "desc": "Shields against negative planetary effects."
+                        }
+                    ]
+                },
+                "yellowSapphire": {
+                    "name": "Yellow Sapphire (Pukhraj)",
+                    "rulingPlanet": "Jupiter",
+                    "description": "The Yellow Sapphire, ruled by Jupiter, is the ultimate stone for divine grace, wisdom, and good fortune. As your Life Stone, it unlocks immense knowledge, spiritual elevation, and structural professional success.",
+                    "benefits": [
+                        {
+                            "title": "Divine Grace",
+                            "desc": "Brings immense good fortune and cosmic luck."
+                        },
+                        {
+                            "title": "Deep Wisdom",
+                            "desc": "Sharpens decision making and spiritual alignment."
+                        },
+                        {
+                            "title": "Professional Growth",
+                            "desc": "Attracts noble career opportunities and wealth."
+                        }
+                    ]
+                },
+                "blueSapphire": {
+                    "name": "Blue Sapphire (Neelam)",
+                    "rulingPlanet": "Saturn",
+                    "description": "The Blue Sapphire, ruled by Saturn, brings unmatched discipline, mental focus, and rapid professional growth. Extremely powerful, it removes blockages and brings massive, steady life breakthroughs.",
+                    "benefits": [
+                        {
+                            "title": "Life Breakthroughs",
+                            "desc": "Removes recurring obstacles and long-term blockages."
+                        },
+                        {
+                            "title": "Laser Focus",
+                            "desc": "Enhances productivity, hard work, and discipline."
+                        },
+                        {
+                            "title": "Professional Rewards",
+                            "desc": "Attracts extreme financial rewards and leadership."
+                        }
+                    ]
+                }
+            }
+        },
+        "babyNameFinder": {
+            "title": "Baby Names",
+            "title2": "Find the perfect name for your little one",
+            "parentDetails": "Parent Details",
+            "fatherName": "Father's Name",
+            "motherName": "Mother's Name",
+            "namePlaceholder": "Enter name",
+            "babyDetails": "Baby Details",
+            "dateOfBirth": "Date of Birth",
+            "selectDate": "Select date",
+            "timeOfBirth": "Time of Birth",
+            "placeOfBirth": "Place of Birth",
+            "searchLocation": "Search location",
+            "gender": "Gender",
+            "male": "Male",
+            "female": "Female",
+            "generating": "Generating...",
+            "generate": "Generate Baby Names",
+            "locationError": "Your birth place is incorrect. Please update birth place in profile"
+        },
+        "babyNamesResultPage": {
+            "title": "Baby Names",
+            "suggestedNames": "Suggested Names",
+            "description": "Based on nakshatra & rashi from birth details",
+            "nakshatraLabel": "Nakshatra:",
+            "rashiLabel": "Rashi"
+        },
+        "kundliMatch": {
+            "title": "Kundli matching",
+            "title2": "Find the percentage with your loved once",
+            "resultTitle": "Matching Report",
+            "partner1": "Partner 1",
+            "partner2": "Partner 2",
+            "generate": "Generate Matching Report",
+            "fullName": "Full Name",
+            "gender": "Gender",
+            "male": "Male",
+            "female": "Female",
+            "dateOfBirth": "Date of Birth",
+            "selectDate": "Select date",
+            "timeOfBirth": "Time of Birth",
+            "placeOfBirth": "Place of Birth",
+            "searchLocation": "Search location",
+            "namePlaceholder": "Enter name",
+            "gunaMilan": "Guna Milan",
+            "breakdownTitle": "Guna Breakdown",
+            "validation": {
+                "nameRequired": "Name is required",
+                "genderRequired": "Please select a gender",
+                "dateRequired": "Date of birth is required",
+                "timeRequired": "Time of birth is required",
+                "locationSuggestionRequired": "Please select a location from the dropdown suggestions",
+                "locationRequired": "Place of birth is required"
+            },
+            "locationError": "Your birth place is incorrect. Please update birth place in profile",
+            "error": "Something went wrong fetching the match report.",
+            "recommendations": {
+                "veryGoodMatch": "Very Good Match",
+                "goodCompatibility": "Good Compatibility",
+                "averageCompatibility": "Average Compatibility",
+                "lowCompatibility": "Low Compatibility",
+                "excellentCompatibility": "Excellent Compatibility"
+            },
+            "kootas": {
+                "varna": "Varna",
+                "vasya": "Vasya",
+                "tara": "Tara",
+                "yoni": "Yoni",
+                "grahaMaitri": "Graha Maitri",
+                "gana": "Gana",
+                "bhakoot": "Bhakoot",
+                "nadi": "Nadi"
+            },
+            "kootaCategories": {
+                "spiritualCompatibility": "Spiritual compatibility",
+                "powerDynamics": "Power dynamics",
+                "birthStarCompatibility": "Birth star compatibility",
+                "sexualCompatibility": "Sexual compatibility",
+                "planetaryFriendship": "Planetary friendship",
+                "temperamentCompatibility": "Temperament compatibility",
+                "emotionalHarmony": "Emotional harmony",
+                "healthAndGenetics": "Health and genetics",
+                "healthGenesCompatibility": "Health/genes compatibility",
+                "natureCompatibility": "Nature compatibility",
+                "financialProsperity": "Financial prosperity"
+            },
+            "kootaStatuses": {
+                "match": "Match",
+                "good": "Good",
+                "neutral": "Neutral",
+                "friend": "Friend",
+                "excellent": "Excellent",
+                "average": "Average",
+                "poor": "Poor",
+                "noVasyaEqualPower": "No Vasya (equal power)",
+                "fullVasyaOneDominates": "Full Vasya (one dominates)",
+                "friendlySameSex": "Friendly (same sex)",
+                "sameNatureExcellent": "Same nature (excellent)",
+                "sameMoonSignExcellent": "Same moon sign (excellent)",
+                "nadiDoshaPresent": "Nadi Dosha present"
+            }
+        },
+        "mangalDosh": {
+            "title": "Mangal Dosh Check",
+            "title2": "Check Your mangalik dosh",
+            "subtitle": "Book authentic Vedic rituals performed by learned pandits at sacred temples",
+            "kundliAnalysis": "Kundli Analysis",
+            "whatIsTitle": "What is Mangal Dosh?",
+            "whatIsDesc": "Mars in the 1st, 2nd, 4th, 7th, 8th or 12th house causes Mangal Dosh, affecting marriage compatibility and relationships.",
+            "dateOfBirth": "Date of Birth",
+            "timeOfBirth": "Time of Birth",
+            "placeOfBirth": "Place of Birth",
+            "searchLocation": "Search location",
+            "gender": "Gender",
+            "male": "Male",
+            "female": "Female",
+            "check": "Check Mangal Dosh",
+            "locationError": "Your birth place is incorrect. Please update birth place in profile"
+        },
+        "loveCalculator": {
+            "title": "Love Calculator",
+            "subtitle": "Find the percentage with your loved once",
+            "resultTitle": "Matching Report",
+            "partner1": "Partner 1",
+            "partner2": "Partner 2",
+            "generate": "Calculate",
+            "fullName": "Full Name",
+            "namePlaceholder": "Enter name",
+            "gender": "Gender",
+            "male": "Male",
+            "female": "Female",
+            "compatibility": "Compatibility",
+            "defaultLabel": "Very Good Match ✨",
+            "breakdownTitle": "Love Breakdown",
+            "breakdown": {
+                "spiritualCompatibility": "Spiritual compatibility",
+                "mutualAttraction": "Mutual attraction",
+                "birthStarCompatibility": "Birth star compatibility",
+                "physicalCompatibility": "Physical compatibility",
+                "mentalCompatibility": "Mental compatibility",
+                "temperamentMatch": "Temperament match",
+                "loveAndHealth": "Love & health",
+                "healthAndGenes": "Health & genes"
+            }
+        },
+        "freeKundli": {
+            "birthDetails": {
+                "title": "Birth Details",
+                "name": "Name",
+                "date": "Date",
+                "time": "Time",
+                "place": "Place",
+                "latitude": "Latitude",
+                "longitude": "Longitude",
+                "timezone": "Timezone",
+                "sunrise": "Sunrise",
+                "sunset": "Sunset",
+                "ayanamsha": "Ayanamsha"
+            },
+            "panchangDetails": {
+                "title": "Panchang Details",
+                "tithi": "Tithi",
+                "karan": "Karan",
+                "yog": "Yog",
+                "nakshatra": "Nakshatra"
+            },
+            "navamsaChart": {
+                "title": "Navamsa Chart",
+                "northIndian": "North Indian",
+                "southIndian": "South Indian",
+                "loading": "Loading chart...",
+                "unavailable": "Chart data unavailable."
+            },
+            "planetaryPositions": {
+                "title": "Planetary Positions",
+                "planet": "Planet",
+                "sign": "Sign",
+                "degree": "Degree",
+                "loading": "Loading planetary positions...",
+                "unavailable": "Data unavailable."
+            }
+        },
+        "panchang": {
+            "sunMoon": {
+                "sunrise": "Sunrise",
+                "sunset": "Sunset",
+                "moonrise": "Moonrise",
+                "moonset": "Moonset"
+            },
+            "auspiciousTimes": {
+                "title": "Auspicious / Inauspicious Time",
+                "abhijeetMuhurat": "Abhijeet Muhurat",
+                "guliKaal": "GuliKaal",
+                "rahuKaal": "Rahukaal",
+                "yamghantKaal": "Yamghant Kaal"
+            },
+            "table": {
+                "title": "Panchang",
+                "tithi": "Tithi",
+                "karan": "Karan",
+                "nakshatra": "Nakshatra",
+                "yog": "Yog",
+                "at": "at"
+            },
+            "hinduCalendar": {
+                "title": "Hindu Calendar",
+                "vikramSamvat": "Vikram Samvat",
+                "shakaSamvat": "Shaka Samvat",
+                "month": "Month",
+                "paksha": "Paksha"
+            },
+            "page": {
+                "title": "Panchang Details",
+                "today": "Today",
+                "unknownLocation": "Unknown location"
+            }
+        },
+        "toolsPage": {
+            "subtitle": "Explore mystical tools",
+            "promo": {
+                "shop": {
+                    "title": "Astro Shop",
+                    "description": "Purchase your gemstones"
+                },
+                "learn": {
+                    "title": "Learn",
+                    "description": "Learn tarot and astrology"
+                }
+            },
+            "tabs": {
+                "all": "All",
+                "tools": "Tools",
+                "calculators": "Calculators",
+                "readings": "Readings",
+                "premiumServices": "Premium Services"
+            },
+            "tools": {
+                "loveCalculator": "Love Calculator",
+                "gemstoneFinder": "Gemstone Finder",
+                "mangalDosh": "Mangal Dosh",
+                "panchang": "Panchang",
+                "babyNames": "Baby Names",
+                "vastuCompass": "Vastu Compass",
+                "kundliMatch": "Kundli Match",
+                "numerologyServices": "Numerology Services",
+                "freeKundli": "Free Kundli",
+                "vivahMuhurthConsultation": "Vivah Muhurth Consultation",
+                "birthTimeRectification": "Birth Time Rectification"
+            }
+        },
+        "mangalDoshResult": {
+            "status": {
+                "detected": "Mangal Dosh Detected",
+                "clear": "No Mangal Dosh"
+            },
+            "severityLabel": "{{severity}} Severity",
+            "marsInHouse": "Mars in {{ordinal}} House ({{house}}){{signPart}}",
+            "birthChartTitle": "Birth Chart Houses",
+            "remediesTitle": "Remedies",
+            "marsTag": "♂ Mars",
+            "remedies": {
+                "healthAndGenes": "Health & genes",
+                "reciteHanumanChalisaDaily": "Recite Hanuman Chalisa daily",
+                "observeFastOnTuesdays": "Observe fast on Tuesdays",
+                "donateRedItemsOnTuesdays": "Donate red items (lentils, cloth) on Tuesdays",
+                "worshipLordHanumanOrKartikeya": "Worship Lord Hanuman or Kartikeya",
+                "wearCoralGemstone": "Wear coral gemstone (after consulting astrologer)"
+            },
+            "houses": {
+                "lagna": "Lagna",
+                "dhana": "Dhana",
+                "sahaja": "Sahaja",
+                "sukha": "Sukha",
+                "putra": "Putra",
+                "ari": "Ari",
+                "kalatra": "Kalatra",
+                "mrityu": "Mrityu",
+                "dharma": "Dharma",
+                "karma": "Karma",
+                "labha": "Labha",
+                "vyaya": "Vyaya"
+            },
+            "ordinals": {
+                "first": "1st",
+                "second": "2nd",
+                "third": "3rd",
+                "fourth": "4th",
+                "fifth": "5th",
+                "sixth": "6th",
+                "seventh": "7th",
+                "eighth": "8th",
+                "ninth": "9th",
+                "tenth": "10th",
+                "eleventh": "11th",
+                "twelfth": "12th"
+            },
+            "severity": {
+                "low": "Low",
+                "moderate": "Moderate",
+                "high": "High"
+            }
+        },
+        "mangalDoshPage": {
+            "title": "Mangal Dosh Check",
+            "locationError": "Please select a precise location from the suggestions.",
+            "genericError": "Something went wrong. Please try again."
+        }
+    },
+    "premium": {
+        "topBar": {
+            "brand": "Zodi Mithra",
+            "title": "Premium"
+        },
+        "hero": {
+            "badge": "Mithra Premium",
+            "titleFirstLine": "Your Cosmic Journey,",
+            "titleSecondLine": "Elevated.",
+            "description": "Become a Zodi Mithra Premium member and unlock a lifetime of spiritual clarity.",
+            "pricePeriod": "/ month",
+            "upgrade": "Upgrade to Premium"
+        },
+        "sections": {
+            "included": "What's included",
+            "testimonials": "What members say"
+        },
+        "features": {
+            "tarot": {
+                "title": "Tarot",
+                "description": "Daily card pulls",
+                "badge": "Daily"
+            },
+            "mantras": {
+                "title": "Mantras",
+                "description": "Unlimited audio",
+                "badge": "Unlimited"
+            },
+            "dhyanam": {
+                "title": "Dhyanam",
+                "description": "Meditation session",
+                "badge": "Guided"
+            },
+            "muhurtham": {
+                "title": "Muhurtham",
+                "description": "Sacred & auspicious timings",
+                "badge": "Accurate"
+            },
+            "liveSession": {
+                "title": "Live Session",
+                "description": "Expert consultation",
+                "badge": "Monthly"
+            }
+        },
+        "actionable": {
+            "title": "Actionable Daily Guidance",
+            "description": "Your personalised To-Do and Not-To-Do lists — celestially calibrated to help you navigate each day with intention"
+        },
+        "horoscope": {
+            "title": "Complete Horoscope",
+            "description": "Monthly & yearly planetary views — your full cosmic map, always accessible.",
+            "checkItems": {
+                "monthly": "Monthly forecast",
+                "yearly": "Yearly planetary path",
+                "report": "Fortune Report (personalised)"
+            }
+        },
+        "testimonial": {
+            "quote": "The Fortune Report felt like someone finally understood my chart. The Muhurtham feature alone was worth it for my daughter's wedding.",
+            "author": "— Lakshmi P., Thrissur"
+        },
+        "wellbeing": {
+            "label": "Well-being · Coming soon",
+            "title": "Healing",
+            "description": "This section is not part of the current plan"
+        },
+        "cta": {
+            "upgrade": "Upgrade to Premium — ₹249",
+            "basic": "Continue with basic features"
+        }
+    },
+    "wellBeing": {
+        "unknown": "Unknown",
+        "header": {
+            "title": "Well-Being",
+            "subtitle": "Sacred sounds for your soul"
+        },
+        "categories": {
+            "exploreMore": "Explore more Categories",
+            "findPerfect": "Find your perfect spiritual journey",
+            "items": {
+                "mantras": {
+                    "tag": "MINDFUL JOURNEYS",
+                    "title": "Mantras",
+                    "subtitle": "Guided sessions for inner peace"
+                },
+                "healing": {
+                    "tag": "SACRED WELLNESS",
+                    "title": "Healing",
+                    "subtitle": "Theta, Reiki, Pranic & more"
+                },
+                "epooja": {
+                    "tag": "SACRED RITUALS",
+                    "title": "E-Pooja",
+                    "subtitle": "Vedic rituals at sacred temples"
+                },
+                "vastu": {
+                    "tag": "ANCIENT SCIENCE",
+                    "title": "Vastu Shastra",
+                    "subtitle": "Transform your space & future"
+                },
+                "dyaan": {
+                    "tag": "COSMIC ALIGNMENTS",
+                    "title": "Dyaan",
+                    "subtitle": "Personalized Dyaans for you"
+                }
+            }
+        },
+        "sessionCard": {
+            "live": "Live",
+            "listening": "listening",
+            "hr": "hr",
+            "mins": "mins"
+        },
+        "mantrasPage": {
+            "title": "Mantras",
+            "subtitle": "Sacred sounds for your spiritual practice",
+            "all": "All",
+            "noMantrasFound": "No mantras found",
+            "forSelection": " for your selection",
+            "mostPopular": "Most Popular",
+            "noPopularMantras": "No popular mantras in this selection.",
+            "searchPlaceholder": "Search here...",
+            "plays": "plays"
+        },
+        "healingPage": {
+            "title": "Healing",
+            "subtitle": "Sacred wellness to shift your energy",
+            "searchPlaceholder": "Search experts or services...",
+            "cancel": "Cancel",
+            "searchResults": "Search Results ({{count}})",
+            "mostPopular": "Most Popular",
+            "noResults": "No results found.",
+            "hero": {
+                "tag": "SACRED WELLNESS",
+                "title": "Heal yourself & <br /> shift your energy",
+                "description": "Release negative beliefs, emotional blocks & trauma with ancient healing",
+                "theta": "Theta Healing",
+                "pranic": "Pranic",
+                "reiki": "Reiki"
+            },
+            "filters": {
+                "all": "All"
+            },
+            "healerCard": {
+                "experience": "Exp: {{years}} Years",
+                "sessions": "{{count}} sessions",
+                "bookSession": "Book Session"
+            }
+        },
+        "liveSessionsPage": {
+            "title": "Live Now",
+            "subtitle": "Join these ongoing sessions",
+            "upcomingTitle": "Upcoming Sessions",
+            "upcomingSubtitle": "Schedule your spiritual time",
+            "noLiveSessions": "No live sessions right now.",
+            "noUpcomingSessions": "No upcoming sessions scheduled."
+        }
+    },
+    "epooja": {
+        "header": {
+            "title": "E-Pooja",
+            "searchPlaceholder": "Search poojas, temples...",
+            "cancel": "Cancel"
+        },
+        "vipBanner": {
+            "tag": "Sacred Rituals • Performed For You",
+            "title": "VIP E-Pooja",
+            "description": "Book authentic Vedic rituals performed by learned pandits at sacred temples"
+        },
+        "filter": {
+            "all": "All"
+        },
+        "categories": {
+            "dosh-nivaran": "Dosh Nivaran",
+            "grah-shanti": "Grah Shanti",
+            "rudrabhishek": "Rudrabhishek",
+            "health": "Health",
+            "wealth": "Wealth",
+            "marriage": "Marriage",
+            "education": "Education",
+            "protection": "Protection",
+            "prosperity": "Prosperity",
+            "career": "Career",
+            "spiritual": "Spiritual"
+        },
+        "items": {
+            "satyanarayan-pooja": "Satyanarayan Pooja"
+        },
+        "list": {
+            "searchResults": "Search Results",
+            "available": "Available Poojas",
+            "noPoojasAvailable": "No poojas available for this category.",
+            "book": "Book"
+        },
+        "detail": {
+            "about": "About This Pooja",
+            "benefits": "Benefits",
+            "included": "What's Included",
+            "bookings": "{{count}} Bookings",
+            "bookPooja": "Book Pooja",
+            "bookAgain": "Book Again",
+            "booking": "Booking...",
+            "pandit": {
+                "prefix": "Pt. ",
+                "defaultRole": "Certified Vedic Pandit",
+                "verified": "Verified"
+            }
+        }
+    },
+    "vastu": {
+        "header": {
+            "title": "Vastu Shastra",
+            "searchPlaceholder": "Search experts or services...",
+            "cancel": "Cancel"
+        },
+        "vipBanner": {
+            "tag": "Ancient Science • Transform Your Space",
+            "title": "Vastu Shastra",
+            "description": "Whether it's home or office, the right Vastu will change your future!"
+        },
+        "filter": {
+            "all": "All"
+        },
+        "categories": {
+            "consultation": "Consultation",
+            "garden": "Garden",
+            "home": "Home",
+            "marriage": "Marriage",
+            "office": "Office",
+            "shop": "Shop",
+            "home-vastu": "Home Vastu",
+            "office-vastu": "Office Vastu",
+            "industrial-vastu": "Industrial Vastu",
+            "plot-selection": "Plot Selection",
+            "interior-vastu": "Interior Vastu"
+        },
+        "items": {},
+        "list": {
+            "searchResults": "Search Results",
+            "available": "All Services",
+            "noServicesAvailable": "No services available for this category.",
+            "book": "Book"
+        },
+        "detail": {
+            "about": "About This Service",
+            "benefits": "Benefits",
+            "included": "What's Included",
+            "bookings": "{{count}} Bookings",
+            "consultations": "{{count}} Consulted",
+            "bookNow": "Book Now",
+            "bookSession": "Book Session",
+            "bookAgain": "Book Again",
+            "booking": "Booking...",
+            "expert": {
+                "prefix": "Exp. ",
+                "defaultRole": "Certified Vastu Expert",
+                "verified": "Verified"
+            }
+        }
+    },
+    "dhyana": {
+        "header": "Dhyana",
+        "modes": {
+            "guided": "Guided",
+            "unguided": "Unguided"
+        },
+        "description": {
+            "guided": "Follow along with soothing vocal guidance and background music to deepen your practice.",
+            "unguided": "Focus on your inner peace with just background music or silent meditation."
+        },
+        "labels": {
+            "duration": "Duration",
+            "min": "min",
+            "bgMusic": "BG Music",
+            "backgroundMusic": "Background Music",
+            "vocalGuide": "Vocal Guide"
+        },
+        "messages": {
+            "noDurations": "No durations available yet.",
+            "noBgMusic": "No {{mode}} background music available yet.",
+            "tapToBegin": "Tap to begin your session"
+        }
+    },
+    "numerology": {
+        "header": "Numerology Services",
+        "subtitle": "Numbers that suits best for you",
+        "title": "Numerology Calculator",
+        "title2": "Calculate your lucky numbers",
+        "inputs": {
+            "namePlaceholder": "Enter name",
+            "dateOfBirth": "Date of Birth",
+            "timeOfBirth": "Time of Birth",
+            "calculate": "Calculate"
+        },
+        "cards": {
+            "lifePath": {
+                "title": "Life Path Number",
+                "description": "The Life Path Number is the most significant number in numerology. It reveals your life's purpose and the main challenges you'll face."
+            },
+            "birthday": {
+                "title": "Birthday Number",
+                "description": "The Birthday Number highlights a special talent or trait that is native to you and helps you understand how you present yourself to the world."
+            },
+            "personality": {
+                "title": "Personality Number",
+                "description": "The Personality Number uncovers the side of yourself that you show to the world, including your habits, traits, and outward demeanor."
+            }
+        },
+        "search": {
+            "placeholder": "Search numerology services...",
+            "cancel": "Cancel",
+            "results": "Search Results ({{count}})"
+        },
+        "allServices": "All Services",
+        "banner": {
+            "title": "Your Numbers Tell Your Story",
+            "subtitle": "Ancient wisdom meets modern insight"
+        },
+        "stats": {
+            "happyClients": "Happy Clients",
+            "numerologists": "Numerologists",
+            "avgRating": "Avg Rating"
+        },
+        "messages": {
+            "noServices": "No numerology services available."
+        },
+        "card": {
+            "popular": "Popular",
+            "startingFrom": "Starting from: ₹{{price}}"
+        },
+        "filter": {
+            "all": "All"
+        }
+    },
+    "tarot": {
+        "header": "Tarot Reading",
+        "subtitle": "Discover your destiny through cards",
+        "options": {
+            "cardOfDay": {
+                "title": "Card of the Day",
+                "subtitle": "View the card of the day selected for you"
+            },
+            "yesOrNo": {
+                "title": "Yes or No",
+                "subtitle": "Ask a question that confusing you",
+                "askQuestion": "Ask your question here!",
+                "placeholder": "Type here"
+            }
+        },
+        "submit": "Submit",
+        "result": {
+            "resultTitle": "Result",
+            "benefitsTitle": "Benefits",
+            "meaningDescription": "<0>{{meaning}}</0>: <1>{{description}}</1>",
+            "descriptions": {
+                "nine-of-pentacles": "The Nine of Pentacles is a card of self-sufficiency and luxury. Upright, it suggests that you are enjoying the fruits of your labor and are experiencing financial independence. It is a good sign for success and comfort.",
+                "devil": "The Devil card warns you to be vigilant about your health today, urging you to break free from toxic habits or dependencies that may be undermining your physical well-being, and to seek out constructive activities that promote healing and vitality. This card highlights the importance of recognizing and addressing any negative patterns or behaviors that may be detrimental to your health. By taking proactive steps to improve your lifestyle and seeking support if needed, you can overcome these challenges and embark on a path of renewed health and well-being, fostering a sense of empowerment and resilience."
+            },
+            "benefitDescriptions": {
+                "nine-of-pentacles": {
+                    "health": "You are likely to feel physically steady and well-supported right now.",
+                    "relationship": "Your relationships may feel calm, stable, and secure.",
+                    "career": "Your work is likely to reward consistency, skill, and independence.",
+                    "finance": "This is a favorable sign for financial stability and earned abundance."
+                },
+                "devil": {
+                    "health": "Pay attention to your health and avoid habits that drain your energy.",
+                    "relationship": "Watch for unhealthy patterns and work toward clearer, more honest communication.",
+                    "career": "You may feel constrained by pressure or expectations; focus on breaking limiting patterns.",
+                    "finance": "Be cautious with finances and avoid choices driven by fear, pressure, or dependency."
+                }
+            },
+            "benefits": {
+                "health": "Health",
+                "relationship": "Relationship",
+                "career": "Career",
+                "finance": "Finance"
+            }
+        },
+        "answers": {
+            "yes": "Yes",
+            "no": "No",
+            "maybe": "Maybe"
+        }
+    },
+    "muhurth": {
+        "title": "Muhurth Finder",
+        "partner1": "Partner 1",
+        "partner2": "Partner 2",
+        "consult": "Consult Astrologer",
+        "errors": {
+            "fillDateTime": "Please fill in the date and time of birth for both partners.",
+            "selectLocation": "Please select a precise location from the suggestions for both partners.",
+            "incorrectBirthPlace": "Your birth place is incorrect. Please update birth place in profile"
+        },
+        "labels": {
+            "fullName": "Full Name",
+            "gender": "Gender",
+            "male": "Male",
+            "female": "Female",
+            "dob": "Date of Birth",
+            "tob": "Time of Birth",
+            "pob": "Place of Birth"
+        },
+        "placeholders": {
+            "enterName": "Enter name",
+            "selectDate": "Select date",
+            "searchLocation": "Search location"
+        },
+        "prefill": {
+            "greeting": "Hi! I need help finding the right Muhurth.",
+            "partner": "Partner {{num}} ({{gender}}): {{name}}, Born: {{date}} at {{time}}, Place: {{place}}"
+        }
+    },
+    "astrology": {
+        "header": {
+            "title": "Astrology",
+            "subtitle": "Find your perfect astrologer"
+        },
+        "filters": {
+            "all": "All",
+            "filter": "filter",
+            "astrologers": "Astrologers",
+            "aiAstrologers": "AI Astrologers"
+        },
+        "sections": {
+            "popular": "Most Popular"
+        },
+        "card": {
+            "experience": "Exp: {{years}} Years",
+            "calls": "{{count}}+ Calls",
+            "noCalls": "0 Calls",
+            "perMin": "/min",
+            "specialtyGeneral": "General",
+            "languageEnglish": "English"
+        },
+        "messages": {
+            "loadError": "Failed to load astrologers. Please try again.",
+            "noAstrologers": "No {{type}}astrologers available at the moment.",
+            "chatRequestSent": "Chat request sent! Wait for astrologer to accept.",
+            "chatRequestPending": "A request is already pending for this astrologer.",
+            "chatRequestFailed": "Failed to send chat request."
+        },
+        "live": "Live",
+        "chatList": {
+            "title": "Chats",
+            "filters": {
+                "all": "All",
+                "medic": "Vedic"
+            },
+            "emptyTitle": "No Chats Yet",
+            "emptyDescription": "When you start a chat with an astrologer, it will appear here.",
+            "noMessagesYet": "No messages yet"
+        }
+    },
+    "specializations": {
+        "Vedic": "Vedic",
+        "Numerology": "Numerology",
+        "numerology": "Numerology",
+        "Vastu": "Vastu",
+        "Tarot": "Tarot",
+        "tarot-reading": "Tarot Reading",
+        "Palmistry": "Palmistry",
+        "Nadi": "Nadi",
+        "Prashana": "Prashana",
+        "KP": "KP",
+        "Lal Kitab": "Lal Kitab",
+        "Face Reading": "Face Reading",
+        "Psychic": "Psychic",
+        "Crystal Healing": "Crystal Healing"
+    },
+    "calendar": {
+        "header": {
+            "title": "Calendar",
+            "subtitle": "Find your dates"
+        },
+        "grid": {
+            "months": [
+                "January",
+                "February",
+                "March",
+                "April",
+                "May",
+                "June",
+                "July",
+                "August",
+                "September",
+                "October",
+                "November",
+                "December"
+            ],
+            "monthsShort": [
+                "Jan",
+                "Feb",
+                "Mar",
+                "Apr",
+                "May",
+                "Jun",
+                "Jul",
+                "Aug",
+                "Sep",
+                "Oct",
+                "Nov",
+                "Dec"
+            ],
+            "days": [
+                "Sun",
+                "Mon",
+                "Tue",
+                "Wed",
+                "Thu",
+                "Fri",
+                "Sat"
+            ]
+        },
+        "details": {
+            "title": "Day Details",
+            "rulingPlanet": "Ruling Planet: {{planet}}",
+            "enjoyDay": "Enjoy your day!",
+            "noHolidays": "No Holidays",
+            "noHolidaysDesc": "There are no significant festivals or holidays today.",
+            "rahuKaal": "Rahu Kaal",
+            "shubhMuhurat": "Shubh Muhurat",
+            "yourEvents": "Your Events",
+            "noEvents": "No events for this day.",
+            "addEvent": "Add Event"
+        },
+        "favorable": {
+            "todayIs": "Today is",
+            "favorableFor": "Favorable for",
+            "notFavorableFor": "Not favorable for"
+        },
+        "shubhDin": {
+            "title": "Shubh Din Finder",
+            "title2": "Select an occasion to find auspicious dates",
+            "searchPlaceholder": "Search occasions…",
+            "cancel": "Cancel",
+            "noOccasionsMatch": "No occasions match \"{{searchQuery}}\"",
+            "genericError": "Something went wrong. Please try again.",
+            "findShubhDin": "Find Shubh Din",
+            "resultSubtitle": "Auspicious dates for {{occasion}}",
+            "resultSubtitleFallback": "Auspicious dates",
+            "noAuspiciousDatesFound": "No auspicious dates found in the next 30 days. Try a different occasion.",
+            "occasions": {
+                "grihaPravesh": "Griha Pravesh",
+                "bhoomiPujan": "Bhoomi Pujan",
+                "propertyPurchase": "Property Purchase",
+                "renovationStart": "Renovation Start",
+                "vehiclePurchase": "Vehicle Purchase",
+                "goldJewelry": "Gold & Jewelry",
+                "investmentTrading": "Investment & Trading",
+                "shopOfficeInauguration": "Shop/Office Inauguration",
+                "newVentureStart": "New Venture Start",
+                "firstSalaryDealing": "First Salary/Dealing",
+                "vivahWedding": "Vivah (Wedding)",
+                "engagement": "Engagement",
+                "namkaran": "Namkaran",
+                "vidyarambh": "Vidyarambh"
+            }
+        },
+        "modal": {
+            "addTitle": "Add New Event",
+            "addSubtitle": "Schedule a new event on your calendar",
+            "eventName": "Event Name",
+            "enterEventName": "Enter Event Name",
+            "eventDate": "Event Date",
+            "selectDate": "Select date",
+            "timeOfEvent": "Time of Event",
+            "reminder": "Reminder",
+            "setReminder": "Set Reminder",
+            "cancel": "Cancel",
+            "saving": "Saving...",
+            "saveEvent": "Add Event",
+            "errors": {
+                "nameRequired": "Event name is required.",
+                "dateRequired": "Event date is required."
+            },
+            "messages": {
+                "success": "Event added successfully!",
+                "failed": "Failed to add event. Please try again."
+            }
+        }
+    },
+    "nakshatras": {
+        "Ashwini": {
+            "favorable": [
+                "Start new projects",
+                "Travel",
+                "Medical treatments"
+            ],
+            "notFavorable": [
+                "Financial investments",
+                "Legal agreements",
+                "Arguments"
+            ]
+        },
+        "Bharani": {
+            "favorable": [
+                "Creative work",
+                "Artistic activities",
+                "Planning finances"
+            ],
+            "notFavorable": [
+                "Major travel",
+                "Signing contracts",
+                "Important meetings"
+            ]
+        },
+        "Krittika": {
+            "favorable": [
+                "Leadership tasks",
+                "Decision making",
+                "Training others"
+            ],
+            "notFavorable": [
+                "Romantic proposals",
+                "Sensitive conversations",
+                "Emotional decisions"
+            ]
+        },
+        "Rohini": {
+            "favorable": [
+                "Business deals",
+                "Investments",
+                "House related activities"
+            ],
+            "notFavorable": [
+                "Aggressive actions",
+                "Arguments",
+                "Risky decisions"
+            ]
+        },
+        "Mrigashira": {
+            "favorable": [
+                "Research",
+                "Learning new skills",
+                "Networking"
+            ],
+            "notFavorable": [
+                "Large financial commitments",
+                "Marriage discussions",
+                "Impulsive actions"
+            ]
+        },
+        "Ardra": {
+            "favorable": [
+                "Problem solving",
+                "Deep research",
+                "Technology work"
+            ],
+            "notFavorable": [
+                "Travel",
+                "Financial risks",
+                "Emotional decisions"
+            ]
+        },
+        "Punarvasu": {
+            "favorable": [
+                "New beginnings",
+                "Family gatherings",
+                "Spiritual work"
+            ],
+            "notFavorable": [
+                "Aggressive negotiations",
+                "Legal disputes",
+                "Impulsive travel"
+            ]
+        },
+        "Pushya": {
+            "favorable": [
+                "Business expansion",
+                "Buying property",
+                "Spiritual rituals"
+            ],
+            "notFavorable": [
+                "Travel",
+                "Risky investments",
+                "Emotional decisions"
+            ]
+        },
+        "Ashlesha": {
+            "favorable": [
+                "Strategic planning",
+                "Research",
+                "Private meetings"
+            ],
+            "notFavorable": [
+                "Public announcements",
+                "Legal agreements",
+                "Trusting strangers"
+            ]
+        },
+        "Magha": {
+            "favorable": [
+                "Leadership work",
+                "Government dealings",
+                "Authority work"
+            ],
+            "notFavorable": [
+                "Casual spending",
+                "Arguments",
+                "Disrespecting elders"
+            ]
+        },
+        "PurvaPhalguni": {
+            "favorable": [
+                "Social gatherings",
+                "Marriage discussions",
+                "Entertainment"
+            ],
+            "notFavorable": [
+                "Serious business decisions",
+                "Financial risks",
+                "Work pressure tasks"
+            ]
+        },
+        "UttaraPhalguni": {
+            "favorable": [
+                "Contracts",
+                "Business agreements",
+                "Partnership work"
+            ],
+            "notFavorable": [
+                "Risky travel",
+                "Impulsive decisions",
+                "Emotional conflicts"
+            ]
+        },
+        "Hasta": {
+            "favorable": [
+                "Creative work",
+                "Crafts",
+                "Learning skills"
+            ],
+            "notFavorable": [
+                "Large financial risks",
+                "Careless actions",
+                "Arguments"
+            ]
+        },
+        "Chitra": {
+            "favorable": [
+                "Design work",
+                "Architecture",
+                "Creative planning"
+            ],
+            "notFavorable": [
+                "Arguments",
+                "Legal conflicts",
+                "Impulsive spending"
+            ]
+        },
+        "Swati": {
+            "favorable": [
+                "Business deals",
+                "Travel",
+                "Networking"
+            ],
+            "notFavorable": [
+                "Emotional decisions",
+                "Long-term commitments",
+                "Impulsiveness"
+            ]
+        },
+        "Vishakha": {
+            "favorable": [
+                "Goal planning",
+                "Career decisions",
+                "Marketing"
+            ],
+            "notFavorable": [
+                "Financial speculation",
+                "Overconfidence",
+                "Impulsive decisions"
+            ]
+        },
+        "Anuradha": {
+            "favorable": [
+                "Friendship meetings",
+                "Partnership work",
+                "Spiritual activities"
+            ],
+            "notFavorable": [
+                "Travel",
+                "Conflict discussions",
+                "Isolation"
+            ]
+        },
+        "Jyeshta": {
+            "favorable": [
+                "Strategic planning",
+                "Leadership decisions",
+                "Research work"
+            ],
+            "notFavorable": [
+                "Arguments",
+                "Major investments",
+                "Travel"
+            ]
+        },
+        "Moola": {
+            "favorable": [
+                "Research",
+                "Spiritual practices",
+                "Breaking bad habits"
+            ],
+            "notFavorable": [
+                "Financial investments",
+                "Marriage discussions",
+                "Starting new ventures"
+            ]
+        },
+        "PurvaAshadha": {
+            "favorable": [
+                "Public speaking",
+                "Creative writing",
+                "Education"
+            ],
+            "notFavorable": [
+                "Legal contracts",
+                "Arguments",
+                "Impulsive spending"
+            ]
+        },
+        "UttaraAshadha": {
+            "favorable": [
+                "Leadership decisions",
+                "Long-term planning",
+                "Government work"
+            ],
+            "notFavorable": [
+                "Impulsive spending",
+                "Short-term thinking",
+                "Conflicts"
+            ]
+        },
+        "Shravana": {
+            "favorable": [
+                "Learning",
+                "Teaching",
+                "Communication"
+            ],
+            "notFavorable": [
+                "Arguments",
+                "Ignoring advice",
+                "Isolation"
+            ]
+        },
+        "Dhanishta": {
+            "favorable": [
+                "Financial planning",
+                "Music and arts",
+                "Networking"
+            ],
+            "notFavorable": [
+                "Major legal decisions",
+                "Impulsive spending",
+                "Arguments"
+            ]
+        },
+        "Shatabhisha": {
+            "favorable": [
+                "Healing practices",
+                "Research",
+                "Technology work"
+            ],
+            "notFavorable": [
+                "Public announcements",
+                "Social gatherings",
+                "Emotional decisions"
+            ]
+        },
+        "PurvaBhadrapada": {
+            "favorable": [
+                "Spiritual learning",
+                "Meditation",
+                "Charity"
+            ],
+            "notFavorable": [
+                "Financial speculation",
+                "Impulsiveness",
+                "Arguments"
+            ]
+        },
+        "UttaraBhadrapada": {
+            "favorable": [
+                "Planning",
+                "Research",
+                "Financial analysis"
+            ],
+            "notFavorable": [
+                "Risky travel",
+                "Emotional decisions",
+                "Impulsive actions"
+            ]
+        },
+        "Revati": {
+            "favorable": [
+                "Travel",
+                "Charity",
+                "Creative work"
+            ],
+            "notFavorable": [
+                "Legal conflicts",
+                "Financial risks",
+                "Overthinking"
+            ]
+        }
+    },
+    "zodiac": {
+        "Aries": "Aries",
+        "Taurus": "Taurus",
+        "Gemini": "Gemini",
+        "Cancer": "Cancer",
+        "Leo": "Leo",
+        "Virgo": "Virgo",
+        "Libra": "Libra",
+        "Scorpio": "Scorpio",
+        "Sagittarius": "Sagittarius",
+        "Capricorn": "Capricorn",
+        "Aquarius": "Aquarius",
+        "Pisces": "Pisces"
+    },
+    "colors": {
+        "Red": "Red",
+        "Pink": "Pink",
+        "Yellow": "Yellow",
+        "White": "White",
+        "Gold": "Gold",
+        "Green": "Green",
+        "Blue": "Blue",
+        "Black": "Black",
+        "Purple": "Purple",
+        "Brown": "Brown",
+        "Sky Blue": "Sky Blue",
+        "Sea Green": "Sea Green"
+    },
+    "orders": {
+        "title": "Order History",
+        "subtitle": "Find all your orders here",
+        "searchPlaceholder": "Search by title, type, status…",
+        "cancel": "Cancel",
+        "noOrdersYet": "No orders yet.",
+        "noOrdersMatch": "No orders match \"{{query}}\"",
+        "recent": "Recent",
+        "past": "Past",
+        "types": {
+            "epooja": "E-Pooja Booking",
+            "vastu": "Vastu Consultation",
+            "healing": "Healing Session",
+            "numerology": "Numerology Reading"
+        },
+        "status": {
+            "in_progress": "In Progress",
+            "completed": "Completed",
+            "cancelled": "Cancelled"
+        },
+        "actions": {
+            "viewDetails": "View Details"
+        },
+        "details": {
+            "notFound": "Order not found.",
+            "title": "Order Details",
+            "subtitle": "Your all orders Details",
+            "videoDelivery": "Video delivery by {{date}}, 8:35 PM IST",
+            "bookingDetails": "Booking Details",
+            "devotee": "Devotee",
+            "bookingDate": "Booking Date",
+            "orderNumber": "Order #{{id}}",
+            "amountPaid": "Amount Paid",
+            "yourPoojaIsOn": "Your Pooja is on",
+            "todaySuffix": " · Today",
+            "bookingConfirmed": "Your Pooja Booking is confirmed",
+            "stayUpdated": "Stay Updated",
+            "turnOnAlerts": "Turn on push alerts to get notified on your booking status.",
+            "enableAlerts": "Enable",
+            "templeDetails": "Temple Details",
+            "temple": "Temple",
+            "poojaDateLabel": "Pooja Date",
+            "byPandit": "By {{pandit}}"
+        }
+    },
+    "wallet": {
+        "myWallet": {
+            "title": "Wallet",
+            "currentBalance": "CURRENT BALANCE",
+            "addMoney": "Add Money",
+            "recentTransactions": "Recent Transactions",
+            "noTransactions": "No transactions found.",
+            "fallbackTransaction": "Transaction"
+        },
+        "addMoney": {
+            "title": "Add Money to Wallet",
+            "enterAmount": "Enter Amount",
+            "proceed": "Proceed to Add Money"
+        },
+        "payment": {
+            "title": "Payment Options",
+            "amountToPay": "Amount to Pay",
+            "sslSecure": "256-bit SSL Encrypted & Secure Payment",
+            "processing": "Processing...",
+            "payNow": "Pay Now",
+            "invalidAmount": "Invalid amount. Please go back and enter a valid amount.",
+            "goBack": "Go Back",
+            "successMessage": "₹{{amount}} added successfully to your wallet!",
+            "errorMessage": "Failed to add money. Please try again.",
+            "methods": {
+                "upi": {
+                    "title": "UPI Apps",
+                    "subtitle": "Phone pay, Google pay, PayTM"
+                },
+                "card": {
+                    "title": "Credit/Debit Card",
+                    "subtitle": "Visa/ Mastercard/ Rupay"
+                },
+                "netbanking": {
+                    "title": "Net Banking",
+                    "subtitle": "All Major Banks"
+                }
+            }
+        }
+    }
+}
